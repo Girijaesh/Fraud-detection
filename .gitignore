@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Large data files — never commit these
+*.csv
+*.zip
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated outputs — run main.py to reproduce these locally
+reports/figures/
+reports/metrics.json
+run_log.txt
+
+# Saved model files — regenerate by running main.py
+models/*.pkl
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
